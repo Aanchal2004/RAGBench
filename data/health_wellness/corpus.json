@@ -1,0 +1,66 @@
+{
+  "name": "health_wellness",
+  "description": "Health and wellness knowledge base covering nutrition, exercise, and mental health",
+  "documents": [
+    {
+      "id": "doc_001",
+      "text": "A balanced diet includes fruits, vegetables, whole grains, lean proteins, and healthy fats. The Mediterranean diet emphasizes olive oil, fish, and plant-based foods. Adequate hydration requires about 2-3 liters of water daily for most adults."
+    },
+    {
+      "id": "doc_002",
+      "text": "Regular aerobic exercise strengthens the heart and lungs. The WHO recommends at least 150 minutes of moderate-intensity activity per week. Running, cycling, and swimming are effective cardio exercises. Consistency matters more than intensity for beginners."
+    },
+    {
+      "id": "doc_003",
+      "text": "Strength training builds muscle mass and bone density. Compound exercises like squats, deadlifts, and bench presses work multiple muscle groups. Progressive overload means gradually increasing weight or reps over time to continue making gains."
+    },
+    {
+      "id": "doc_004",
+      "text": "Sleep is essential for physical recovery and cognitive function. Adults need 7-9 hours per night. Poor sleep increases risk of obesity, diabetes, and cardiovascular disease. Good sleep hygiene includes a consistent schedule and limiting screen time before bed."
+    },
+    {
+      "id": "doc_005",
+      "text": "Stress management techniques include deep breathing, meditation, and progressive muscle relaxation. Chronic stress elevates cortisol levels and can weaken the immune system. Regular physical activity and social connections are natural stress reducers."
+    },
+    {
+      "id": "doc_006",
+      "text": "Mental health encompasses emotional, psychological, and social well-being. Common conditions include anxiety and depression. Cognitive behavioral therapy is an evidence-based treatment. Seeking professional help is a sign of strength, not weakness."
+    },
+    {
+      "id": "doc_007",
+      "text": "Vitamins and minerals support bodily functions. Vitamin D aids calcium absorption and bone health. Iron is critical for oxygen transport in blood. B vitamins help convert food into energy. Supplements should not replace a varied diet."
+    }
+  ],
+  "queries": [
+    {
+      "id": "q_001",
+      "text": "How much water should adults drink daily?",
+      "relevant_doc_ids": ["doc_001"]
+    },
+    {
+      "id": "q_002",
+      "text": "How much weekly exercise does WHO recommend?",
+      "relevant_doc_ids": ["doc_002"]
+    },
+    {
+      "id": "q_003",
+      "text": "What is progressive overload in strength training?",
+      "relevant_doc_ids": ["doc_003"]
+    },
+    {
+      "id": "q_004",
+      "text": "How many hours of sleep do adults need?",
+      "relevant_doc_ids": ["doc_004"]
+    },
+    {
+      "id": "q_005",
+      "text": "What are effective stress management techniques?",
+      "relevant_doc_ids": ["doc_005"]
+    },
+    {
+      "id": "q_006",
+      "text": "What is cognitive behavioral therapy used for?",
+      "relevant_doc_ids": ["doc_006"]
+    }
+  ]
+}

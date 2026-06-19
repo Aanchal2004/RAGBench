@@ -1,0 +1,57 @@
+{
+  "name": "finance_basics",
+  "description": "Personal finance and investing fundamentals",
+  "documents": [
+    {
+      "id": "doc_001",
+      "text": "Compound interest grows wealth exponentially over time. The formula A = P(1 + r/n)^(nt) shows how principal, rate, and time interact. Starting early gives more time for compounding. Even small regular contributions can grow significantly over decades."
+    },
+    {
+      "id": "doc_002",
+      "text": "An emergency fund covers 3-6 months of living expenses. It should be kept in a high-yield savings account for easy access. This fund prevents going into debt during unexpected events like job loss or medical emergencies."
+    },
+    {
+      "id": "doc_003",
+      "text": "Stocks represent ownership shares in a company. Bonds are loans to governments or corporations that pay fixed interest. A diversified portfolio spreads risk across asset classes. Index funds track market benchmarks at low cost."
+    },
+    {
+      "id": "doc_004",
+      "text": "A 401(k) is an employer-sponsored retirement plan with tax advantages. Contributions may be matched by employers. Traditional 401(k) contributions are pre-tax; Roth 401(k) contributions are post-tax with tax-free withdrawals in retirement."
+    },
+    {
+      "id": "doc_005",
+      "text": "Credit scores range from 300 to 850 and affect loan interest rates. Payment history is the largest factor. Keeping credit utilization below 30% helps maintain a good score. Checking your own score is a soft inquiry and does not hurt it."
+    },
+    {
+      "id": "doc_006",
+      "text": "Inflation reduces purchasing power over time. Central banks target around 2% annual inflation. Treasury Inflation-Protected Securities adjust principal with inflation. Real returns subtract inflation from nominal returns."
+    }
+  ],
+  "queries": [
+    {
+      "id": "q_001",
+      "text": "How does compound interest work?",
+      "relevant_doc_ids": ["doc_001"]
+    },
+    {
+      "id": "q_002",
+      "text": "How much should an emergency fund cover?",
+      "relevant_doc_ids": ["doc_002"]
+    },
+    {
+      "id": "q_003",
+      "text": "What is the difference between stocks and bonds?",
+      "relevant_doc_ids": ["doc_003"]
+    },
+    {
+      "id": "q_004",
+      "text": "What are the tax benefits of a 401(k)?",
+      "relevant_doc_ids": ["doc_004"]
+    },
+    {
+      "id": "q_005",
+      "text": "What factors affect credit scores?",
+      "relevant_doc_ids": ["doc_005"]
+    }
+  ]
+}

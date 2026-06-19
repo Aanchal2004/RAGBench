@@ -1,0 +1,15 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../data:/app/data
+      - ./artifacts:/app/artifacts
+      - ragbench_db:/app
+    environment:
+      - DATABASE_URL=sqlite:///./ragbench.db
+      - CORS_ORIGINS=["http://localhost:3000"]
+
+volumes:
+  ragbench_db:

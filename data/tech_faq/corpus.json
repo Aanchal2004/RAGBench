@@ -1,0 +1,75 @@
+{
+  "name": "tech_faq",
+  "description": "Technology FAQ corpus covering cloud, databases, and web development",
+  "documents": [
+    {
+      "id": "doc_001",
+      "text": "Cloud computing delivers computing services including servers, storage, databases, networking, and software over the internet. Major providers include AWS, Google Cloud, and Microsoft Azure. Benefits include scalability, pay-as-you-go pricing, and reduced infrastructure management."
+    },
+    {
+      "id": "doc_002",
+      "text": "SQL databases store data in structured tables with rows and columns. PostgreSQL is an open-source relational database known for reliability and advanced features like JSON support and full-text search. MySQL is widely used for web applications."
+    },
+    {
+      "id": "doc_003",
+      "text": "NoSQL databases are designed for flexible schemas and horizontal scaling. MongoDB stores documents in BSON format. Redis is an in-memory key-value store used for caching and real-time applications. Cassandra excels at write-heavy distributed workloads."
+    },
+    {
+      "id": "doc_004",
+      "text": "REST APIs use HTTP methods GET, POST, PUT, DELETE to perform CRUD operations on resources. JSON is the most common response format. RESTful design emphasizes statelessness, resource-based URLs, and standard status codes."
+    },
+    {
+      "id": "doc_005",
+      "text": "Docker containers package applications with their dependencies into isolated environments. Kubernetes orchestrates container deployments across clusters, handling scaling, load balancing, and self-healing. Together they form the foundation of modern DevOps."
+    },
+    {
+      "id": "doc_006",
+      "text": "Machine learning models require training data, feature engineering, and evaluation metrics. Supervised learning uses labeled datasets. Common frameworks include TensorFlow, PyTorch, and scikit-learn. GPU acceleration significantly speeds up training."
+    },
+    {
+      "id": "doc_007",
+      "text": "Vector databases store high-dimensional embeddings for similarity search. FAISS is a library for efficient similarity search. Qdrant and Pinecone are managed vector database services. They are essential for retrieval-augmented generation systems."
+    },
+    {
+      "id": "doc_008",
+      "text": "Authentication verifies user identity while authorization controls access to resources. JWT tokens are commonly used for stateless API authentication. OAuth 2.0 enables third-party login. Multi-factor authentication adds an extra security layer."
+    }
+  ],
+  "queries": [
+    {
+      "id": "q_001",
+      "text": "What are the benefits of cloud computing?",
+      "relevant_doc_ids": ["doc_001"]
+    },
+    {
+      "id": "q_002",
+      "text": "Which open-source SQL database supports JSON?",
+      "relevant_doc_ids": ["doc_002"]
+    },
+    {
+      "id": "q_003",
+      "text": "What is Redis used for?",
+      "relevant_doc_ids": ["doc_003"]
+    },
+    {
+      "id": "q_004",
+      "text": "How do REST APIs handle CRUD operations?",
+      "relevant_doc_ids": ["doc_004"]
+    },
+    {
+      "id": "q_005",
+      "text": "What does Kubernetes do for containers?",
+      "relevant_doc_ids": ["doc_005"]
+    },
+    {
+      "id": "q_006",
+      "text": "What libraries are used for vector similarity search?",
+      "relevant_doc_ids": ["doc_007"]
+    },
+    {
+      "id": "q_007",
+      "text": "What is the difference between authentication and authorization?",
+      "relevant_doc_ids": ["doc_008"]
+    }
+  ]
+}
