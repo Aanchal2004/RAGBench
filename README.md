@@ -195,7 +195,15 @@ RAGBench/
 
 ## Deployment
 
-See [DEPLOY.md](DEPLOY.md) for Vercel (frontend) + Render (backend) setup.
+Ready to deploy — no code changes needed. See **[DEPLOY.md](DEPLOY.md)** for step-by-step setup.
+
+| Step | Platform | What to do |
+|------|----------|------------|
+| 1 | **Render** | New Blueprint → connect repo → uses `render.yaml` + `Dockerfile` |
+| 2 | **Vercel** | Import repo, root = `frontend`, set `NEXT_PUBLIC_API_URL` |
+| 3 | **Render** | Add `CORS_ORIGINS` with your Vercel URL |
+
+Configs included: `render.yaml`, `Dockerfile`, `frontend/vercel.json`, `frontend/.env.local.example`.
 
 ---
 
