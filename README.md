@@ -141,6 +141,22 @@ docker run -p 8000:8000 ragbench-api
 
 ---
 
+## Screenshots
+
+### Dashboard
+
+Summary stats, leaderboard, latest runs, and comparison charts. Sidebar navigation with dark mode toggle.
+
+![RAGBench dashboard — metrics, leaderboard, and run history](screenshot/dashboard.png)
+
+### New Benchmark
+
+Configure dataset, chunking, embedding model, retrieval method, top-k, and optional reranker before running a retrieval eval.
+
+![RAGBench new benchmark configuration form](screenshot/new-benchmark.png)
+
+---
+
 ## Project structure
 
 ```
@@ -152,6 +168,7 @@ RAGBench/
 │       └── services/  # Chunkers, retrievers, metrics, insights
 ├── frontend/          # Next.js dashboard (dark mode, sidebar)
 ├── data/              # 3 labeled sample corpora
+├── screenshot/        # UI screenshots for README
 ├── Dockerfile
 ├── render.yaml        # Render deployment
 ├── DEPLOY.md          # Vercel + Render guide
